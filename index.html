@@ -1,0 +1,58 @@
+<!DOCTYPE html> 
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha clinica</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Segoe UI;
+        }
+
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #000, #111, #1a1a1a);
+            overflow: hidden;
+        }
+
+        body:before{
+            content: '';
+            position: absolute;
+            width: 400%;
+            height: 400%;
+            background: #00ff8850;
+            border-radius: 50%;
+            filter: blur(120px);
+            animation: move 8s infinite alternate;
+        }
+        @keyframes move {
+            to{
+                transform: translate(250px, 150px);
+            }
+
+        }
+        .card {
+            width: 380px;
+            padding: 30px;
+            border-radius: 25px;
+            background:rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, .1)
+
+            
+
+
+        }
+
+
+
+    </style>
+
